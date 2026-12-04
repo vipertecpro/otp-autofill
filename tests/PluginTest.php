@@ -19,7 +19,14 @@ describe('Plugin Manifest', function () {
         expect(json_last_error())->toBe(JSON_ERROR_NONE);
         expect($this->manifest['name'])->toBe('vipertecpro/otp-autofill');
         expect($this->manifest['namespace'])->toBe('OtpAutofill');
-        expect($this->manifest['version'])->toBe('1.0.0');
+        expect($this->manifest['version'])->toBe('1.0.1');
+    });
+
+    it('allows every mobile-ui minor from 0.8 to 0.11', function () {
+        $composer = json_decode(file_get_contents($this->pluginPath.'/composer.json'), true);
+        $allowed = array_map('trim', explode('||', $composer['require']['nativephp/mobile-ui']));
+
+        expect($allowed)->toBe(['^0.8', '^0.9', '^0.10', '^0.11']);
     });
 
     it('exposes the three bridge functions', function () {
@@ -124,7 +131,7 @@ describe('Documentation', function () {
             ->not->toMatch('/\\b(official|certified|partner)\\b/i');
     });
 
-    it('lists the 1.0.0 release in the changelog', function () {
-        expect(file_get_contents($this->pluginPath.'/CHANGELOG.md'))->toContain('## [1.0.0]');
+    it('lists the 1.0.1 release in the changelog', function () {
+        expect(file_get_contents($this->pluginPath.'/CHANGELOG.md'))->toContain('## [1.0.1]');
     });
 });

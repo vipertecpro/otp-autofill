@@ -1,6 +1,6 @@
 {
     "name": "vipertecpro/otp-autofill",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "SMS one-time-code autofill: a native <native:otp-field> that iOS fills from the keyboard's code suggestion, plus the Android SMS User Consent and SMS Retriever APIs that read the code from the incoming SMS — no SMS permission, result by event.",
     "namespace": "OtpAutofill",
     "keywords": [

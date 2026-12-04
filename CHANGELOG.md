@@ -4,6 +4,18 @@ All notable changes to `vipertecpro/otp-autofill` are documented here.
 The format is based on Keep a Changelog, and this project adheres to
 Semantic Versioning.
 
+## [1.0.1] - 2026-12-04
+
+### Fixed
+- Installs with `nativephp/mobile-ui` 0.9, 0.10 and 0.11. The constraint was
+  `^0.8`, which in Composer's rules for 0.x versions allowed only 0.8, so
+  current apps on 0.11 could not install the plugin.
+
+### Notes
+- No code change. The theme tokens, renderer signatures, event bridge and
+  manifest keys the plugin uses were compared with mobile-ui 0.11.0 and
+  NativePHP Mobile 4.9.0 and are unchanged. Device tests were last run on 0.8.0.
+
 ## [1.0.0] - 2026-10-07
 
 First release. Verified on the iOS Simulator (iPhone 17 Pro, iOS 26.5) and an
