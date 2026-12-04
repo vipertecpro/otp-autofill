@@ -31,7 +31,7 @@ Hand-written Swift and Kotlin; the only dependency is Google Play services'
 ## Requirements
 
 - PHP 8.4+
-- NativePHP Mobile v4 (`nativephp/mobile: ^4.0`) with `nativephp/mobile-ui` 0.8+ for the theme tokens — tested against 4.6 and 0.8.0
+- NativePHP Mobile v4 (`nativephp/mobile: ^4.0`) with `nativephp/mobile-ui` 0.8 to 0.11 for the theme tokens — tested on devices against 4.6 and 0.8.0; 0.11.0 checked against its API
 - iOS 15+ / Android 10+ (API 29) with Google Play services for the SMS APIs
 
 ## Installation
